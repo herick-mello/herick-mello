@@ -29,19 +29,29 @@ Aplicação interativa desenvolvida para explorar anúncios de veículos usados 
 
 ### 02 · Mercado de videogames
 
-Estudo integrado da TripleTen sobre padrões de vendas, plataformas, gêneros e perfis regionais de jogadores. Inclui preparação dos dados, visualizações, correlações e testes de hipóteses.
+Projeto integrado aprovado pela TripleTen. Análise de 16.715 registros originais, vendas por plataforma e gênero, diferenças regionais, correlações e testes de hipóteses para orientar decisões comerciais.
 
 **Tecnologias:** Python · Pandas · NumPy · Plotly · SciPy
 
-*Em preparação para publicação.*
+[Análise e notebook](https://github.com/herick-mello/tripleten-data-analytics/tree/main/06-loja-ice)
 
 ### 03 · Comportamento de compras (Instacart)
 
-Análise exploratória de pedidos e produtos de uma operação de supermercado on-line, com estudo de frequência de compras e recompra.
+Integração de cinco tabelas e análise exploratória de pedidos e produtos de uma operação de supermercado on-line. A média da proporção de itens recomprados por cliente foi de 49,5%.
 
 **Tecnologias:** Python · Pandas · Jupyter Notebook
 
-*Em preparação para publicação.*
+[Análise e notebook](https://github.com/herick-mello/tripleten-data-analytics/tree/main/03-instacart)
+
+### 04 · Receita em telecomunicações (Megaline)
+
+Estudo de 500 clientes, com cálculo de receita mensal e comparação estatística dos planos Surf e Ultimate. O Ultimate apresentou receita média superior (US$ 72,31 contra US$ 60,71).
+
+**Tecnologias:** Python · Pandas · NumPy · SciPy
+
+[Análise e notebook](https://github.com/herick-mello/tripleten-data-analytics/tree/main/04-megaline)
+
+**[Veja todos os seis projetos acadêmicos](https://github.com/herick-mello/tripleten-data-analytics)**
 
 ## Formação e interesses
 
